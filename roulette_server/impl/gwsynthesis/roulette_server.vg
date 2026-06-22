@@ -1,0 +1,61 @@
+//
+//Written by GowinSynthesis
+//Tool Version "V1.9.12 (64-bit)"
+//Mon Jun 22 14:21:41 2026
+
+//Source file index table:
+//file0 "\C:/Users/maine/Documents/roulette/roulette_server/src/main.sv"
+`timescale 100 ps/100 ps
+module roulette (
+  clock,
+  button,
+  current_judge_led,
+  one_judge_state,
+  two_judge_state,
+  three_judge_state,
+  four_judge_state
+)
+;
+input clock;
+input button;
+output current_judge_led;
+output one_judge_state;
+output two_judge_state;
+output three_judge_state;
+output four_judge_state;
+wire VCC;
+wire GND;
+  OBUF current_judge_led_obuf (
+    .O(current_judge_led),
+    .I(VCC) 
+);
+  TBUF one_judge_state_s0 (
+    .O(one_judge_state),
+    .I(GND),
+    .OEN(VCC) 
+);
+  TBUF two_judge_state_s0 (
+    .O(two_judge_state),
+    .I(GND),
+    .OEN(VCC) 
+);
+  TBUF three_judge_state_s0 (
+    .O(three_judge_state),
+    .I(GND),
+    .OEN(VCC) 
+);
+  TBUF four_judge_state_s0 (
+    .O(four_judge_state),
+    .I(GND),
+    .OEN(VCC) 
+);
+  VCC VCC_cZ (
+    .V(VCC)
+);
+  GND GND_cZ (
+    .G(GND)
+);
+  GSR GSR (
+    .GSRI(VCC) 
+);
+endmodule /* roulette */
