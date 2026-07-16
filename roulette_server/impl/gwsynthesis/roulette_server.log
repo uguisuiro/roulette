@@ -1,18 +1,9 @@
 GowinSynthesis start
 Running parser ...
-Analyzing Verilog file 'C:\Users\maine\Documents\roulette\roulette_server\src\main.sv'
-Undeclared symbol 'one_judge_led', assumed default net type 'wire'("C:\Users\maine\Documents\roulette\roulette_server\src\main.sv":48)
-Undeclared symbol 'two_judge_led', assumed default net type 'wire'("C:\Users\maine\Documents\roulette\roulette_server\src\main.sv":49)
-Undeclared symbol 'three_judge_led', assumed default net type 'wire'("C:\Users\maine\Documents\roulette\roulette_server\src\main.sv":50)
-Undeclared symbol 'four_judge_led', assumed default net type 'wire'("C:\Users\maine\Documents\roulette\roulette_server\src\main.sv":51)
-Compiling module 'roulette'("C:\Users\maine\Documents\roulette\roulette_server\src\main.sv":1)
-Extracting RAM for identifier 'judge_led_status'("C:\Users\maine\Documents\roulette\roulette_server\src\main.sv":16)
-WARN  (EX3791) : Expression size 2 truncated to fit in target size 1("C:\Users\maine\Documents\roulette\roulette_server\src\main.sv":42)
+Analyzing Verilog file '\\mac\Home\Documents\roulette\roulette_server\src\main.sv'
+Compiling module 'roulette'("\\mac\Home\Documents\roulette\roulette_server\src\main.sv":1)
+Extracting RAM for identifier 'judge_led_status'("\\mac\Home\Documents\roulette\roulette_server\src\main.sv":18)
 NOTE  (EX0101) : Current top module is "roulette"
-WARN  (EX0211) : The output port "one_judge_state" of module "roulette" has no driver, assigning undriven bits to Z, simulation mismatch possible("C:\Users\maine\Documents\roulette\roulette_server\src\main.sv":9)
-WARN  (EX0211) : The output port "two_judge_state" of module "roulette" has no driver, assigning undriven bits to Z, simulation mismatch possible("C:\Users\maine\Documents\roulette\roulette_server\src\main.sv":10)
-WARN  (EX0211) : The output port "three_judge_state" of module "roulette" has no driver, assigning undriven bits to Z, simulation mismatch possible("C:\Users\maine\Documents\roulette\roulette_server\src\main.sv":11)
-WARN  (EX0211) : The output port "four_judge_state" of module "roulette" has no driver, assigning undriven bits to Z, simulation mismatch possible("C:\Users\maine\Documents\roulette\roulette_server\src\main.sv":12)
 [5%] Running netlist conversion ...
 Running device independent optimization ...
 [10%] Optimizing Phase 0 completed
@@ -29,6 +20,6 @@ Running technical mapping ...
 [75%] Tech-Mapping Phase 2 completed
 [80%] Tech-Mapping Phase 3 completed
 [90%] Tech-Mapping Phase 4 completed
-[95%] Generate netlist file "C:\Users\maine\Documents\roulette\roulette_server\impl\gwsynthesis\roulette_server.vg" completed
-[100%] Generate report file "C:\Users\maine\Documents\roulette\roulette_server\impl\gwsynthesis\roulette_server_syn.rpt.html" completed
+[95%] Generate netlist file "\\mac\Home\Documents\roulette\roulette_server\impl\gwsynthesis\roulette_server.vg" completed
+[100%] Generate report file "\\mac\Home\Documents\roulette\roulette_server\impl\gwsynthesis\roulette_server_syn.rpt.html" completed
 GowinSynthesis finish

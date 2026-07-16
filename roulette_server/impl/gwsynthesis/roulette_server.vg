@@ -1,10 +1,10 @@
 //
 //Written by GowinSynthesis
 //Tool Version "V1.9.12 (64-bit)"
-//Mon Jun 22 14:37:02 2026
+//Thu Jul 16 22:36:23 2026
 
 //Source file index table:
-//file0 "\C:/Users/maine/Documents/roulette/roulette_server/src/main.sv"
+//file0 "\//mac/Home/Documents/roulette/roulette_server/src/main.sv"
 `timescale 100 ps/100 ps
 module roulette (
   clock,
@@ -23,31 +23,1503 @@ output one_judge_state;
 output two_judge_state;
 output three_judge_state;
 output four_judge_state;
+wire clock_d;
+wire button_d;
+wire n156_4;
+wire n157_3;
+wire n384_3;
+wire count_pending_2_8;
+wire judge_led_status_204;
+wire judge_led_status_206;
+wire judge_led_status_208;
+wire judge_led_status_210;
+wire judge_led_status_212;
+wire n119_6;
+wire n117_6;
+wire n116_6;
+wire n115_6;
+wire n114_6;
+wire n113_6;
+wire n112_6;
+wire n111_6;
+wire n110_6;
+wire n108_6;
+wire n107_6;
+wire n106_6;
+wire n105_6;
+wire n104_6;
+wire n103_6;
+wire n102_6;
+wire n101_6;
+wire n100_6;
+wire n384_4;
+wire n384_5;
+wire n384_6;
+wire n384_7;
+wire button_lock_9;
+wire count_pending_2_9;
+wire judge_led_status_213;
+wire judge_led_status_214;
+wire n118_7;
+wire n116_7;
+wire n114_7;
+wire n111_7;
+wire n110_7;
+wire n109_7;
+wire n107_7;
+wire n106_7;
+wire n105_7;
+wire n101_7;
+wire n384_8;
+wire n384_9;
+wire n384_10;
+wire n384_11;
+wire n384_12;
+wire n384_13;
+wire n384_14;
+wire button_lock_10;
+wire button_lock_11;
+wire button_lock_12;
+wire button_lock_13;
+wire n113_8;
+wire n104_8;
+wire n102_8;
+wire button_lock_14;
+wire button_lock_15;
+wire button_lock_16;
+wire n102_10;
+wire n113_10;
+wire n118_9;
+wire n104_10;
+wire n109_9;
+wire judge_led_status_219;
+wire judge_led_status_221;
+wire judge_led_status_223;
+wire judge_led_status_225;
+wire judge_led_status_227;
+wire judge_led_status_229;
+wire judge_led_status_231;
+wire judge_led_status_233;
+wire n200_11;
+wire n99_10;
+wire n120_10;
+wire debounce_counter_20_10;
+wire button_pressed;
+wire button_sync_1;
+wire button_sync_2;
+wire \judge_led_status_judge_led_status_RAMREG_0_G[0]_2 ;
+wire \judge_led_status_judge_led_status_RAMREG_1_G[0]_2 ;
+wire \judge_led_status_judge_led_status_RAMREG_2_G[0]_2 ;
+wire \judge_led_status_judge_led_status_RAMREG_3_G[0]_2 ;
+wire \judge_led_status_judge_led_status_RAMREG_4_G[0]_2 ;
+wire button_lock;
+wire n199_1;
+wire n199_2;
+wire n198_1;
+wire n198_2;
+wire n197_1;
+wire n197_2;
+wire n196_1;
+wire n196_2;
+wire n195_1;
+wire n195_2;
+wire n194_1;
+wire n194_2;
+wire n193_1;
+wire n193_2;
+wire n192_1;
+wire n192_2;
+wire n191_1;
+wire n191_2;
+wire n190_1;
+wire n190_2;
+wire n189_1;
+wire n189_2;
+wire n188_1;
+wire n188_2;
+wire n187_1;
+wire n187_2;
+wire n186_1;
+wire n186_2;
+wire n185_1;
+wire n185_2;
+wire n184_1;
+wire n184_2;
+wire n183_1;
+wire n183_2;
+wire n182_1;
+wire n182_2;
+wire n181_1;
+wire n181_2;
+wire n180_1;
+wire n180_2;
+wire n179_1;
+wire n179_2;
+wire n178_1;
+wire n178_2;
+wire n177_1;
+wire n177_2;
+wire n176_1;
+wire n176_2;
+wire n175_1;
+wire n175_2;
+wire n174_1;
+wire n174_2;
+wire n173_1;
+wire n173_2;
+wire n172_1;
+wire n172_0_COUT;
+wire n98_5;
+wire n158_5;
+wire n234_7;
+wire [28:0] count_value_reg;
+wire [20:0] debounce_counter;
+wire [2:0] count_pending;
 wire VCC;
 wire GND;
+  IBUF clock_ibuf (
+    .O(clock_d),
+    .I(clock) 
+);
+  IBUF button_ibuf (
+    .O(button_d),
+    .I(button) 
+);
   OBUF current_judge_led_obuf (
     .O(current_judge_led),
-    .I(VCC) 
+    .I(\judge_led_status_judge_led_status_RAMREG_0_G[0]_2 ) 
 );
-  TBUF one_judge_state_s0 (
+  OBUF one_judge_state_obuf (
     .O(one_judge_state),
-    .I(GND),
-    .OEN(VCC) 
+    .I(\judge_led_status_judge_led_status_RAMREG_1_G[0]_2 ) 
 );
-  TBUF two_judge_state_s0 (
+  OBUF two_judge_state_obuf (
     .O(two_judge_state),
-    .I(GND),
-    .OEN(VCC) 
+    .I(\judge_led_status_judge_led_status_RAMREG_2_G[0]_2 ) 
 );
-  TBUF three_judge_state_s0 (
+  OBUF three_judge_state_obuf (
     .O(three_judge_state),
-    .I(GND),
-    .OEN(VCC) 
+    .I(\judge_led_status_judge_led_status_RAMREG_3_G[0]_2 ) 
 );
-  TBUF four_judge_state_s0 (
+  OBUF four_judge_state_obuf (
     .O(four_judge_state),
-    .I(GND),
-    .OEN(VCC) 
+    .I(\judge_led_status_judge_led_status_RAMREG_4_G[0]_2 ) 
+);
+  LUT4 n156_s0 (
+    .F(n156_4),
+    .I0(count_pending[1]),
+    .I1(count_pending[0]),
+    .I2(count_pending[2]),
+    .I3(n384_3) 
+);
+defparam n156_s0.INIT=16'hE178;
+  LUT3 n157_s0 (
+    .F(n157_3),
+    .I0(count_pending[1]),
+    .I1(count_pending[0]),
+    .I2(n384_3) 
+);
+defparam n157_s0.INIT=8'h96;
+  LUT4 n384_s0 (
+    .F(n384_3),
+    .I0(n384_4),
+    .I1(n384_5),
+    .I2(n384_6),
+    .I3(n384_7) 
+);
+defparam n384_s0.INIT=16'hFF10;
+  LUT4 count_pending_2_s3 (
+    .F(count_pending_2_8),
+    .I0(count_pending_2_9),
+    .I1(count_pending[2]),
+    .I2(button_pressed),
+    .I3(n384_3) 
+);
+defparam count_pending_2_s3.INIT=16'hFFB0;
+  LUT4 judge_led_status_s177 (
+    .F(judge_led_status_204),
+    .I0(n384_3),
+    .I1(judge_led_status_213),
+    .I2(judge_led_status_219),
+    .I3(count_pending[2]) 
+);
+defparam judge_led_status_s177.INIT=16'h00F8;
+  LUT4 judge_led_status_s178 (
+    .F(judge_led_status_206),
+    .I0(count_pending[0]),
+    .I1(judge_led_status_214),
+    .I2(n384_3),
+    .I3(judge_led_status_223) 
+);
+defparam judge_led_status_s178.INIT=16'hFF40;
+  LUT4 judge_led_status_s179 (
+    .F(judge_led_status_208),
+    .I0(n384_3),
+    .I1(button_pressed),
+    .I2(count_pending[0]),
+    .I3(judge_led_status_214) 
+);
+defparam judge_led_status_s179.INIT=16'hAC00;
+  LUT4 judge_led_status_s180 (
+    .F(judge_led_status_210),
+    .I0(n384_3),
+    .I1(count_pending_2_9),
+    .I2(count_pending[2]),
+    .I3(judge_led_status_229) 
+);
+defparam judge_led_status_s180.INIT=16'hFF80;
+  LUT4 judge_led_status_s181 (
+    .F(judge_led_status_212),
+    .I0(n384_3),
+    .I1(judge_led_status_213),
+    .I2(judge_led_status_219),
+    .I3(count_pending[2]) 
+);
+defparam judge_led_status_s181.INIT=16'hF800;
+  LUT3 n119_s1 (
+    .F(n119_6),
+    .I0(debounce_counter[1]),
+    .I1(debounce_counter[0]),
+    .I2(button_lock_9) 
+);
+defparam n119_s1.INIT=8'h60;
+  LUT4 n117_s1 (
+    .F(n117_6),
+    .I0(debounce_counter[2]),
+    .I1(n118_7),
+    .I2(debounce_counter[3]),
+    .I3(button_lock_9) 
+);
+defparam n117_s1.INIT=16'h7800;
+  LUT3 n116_s1 (
+    .F(n116_6),
+    .I0(debounce_counter[4]),
+    .I1(n116_7),
+    .I2(button_lock_9) 
+);
+defparam n116_s1.INIT=8'h60;
+  LUT4 n115_s1 (
+    .F(n115_6),
+    .I0(debounce_counter[4]),
+    .I1(n116_7),
+    .I2(debounce_counter[5]),
+    .I3(button_lock_9) 
+);
+defparam n115_s1.INIT=16'h7800;
+  LUT4 n114_s1 (
+    .F(n114_6),
+    .I0(n116_7),
+    .I1(n114_7),
+    .I2(debounce_counter[6]),
+    .I3(button_lock_9) 
+);
+defparam n114_s1.INIT=16'h7800;
+  LUT3 n113_s1 (
+    .F(n113_6),
+    .I0(debounce_counter[7]),
+    .I1(n113_10),
+    .I2(button_lock_9) 
+);
+defparam n113_s1.INIT=8'h60;
+  LUT4 n112_s1 (
+    .F(n112_6),
+    .I0(debounce_counter[7]),
+    .I1(n113_10),
+    .I2(debounce_counter[8]),
+    .I3(button_lock_9) 
+);
+defparam n112_s1.INIT=16'h7800;
+  LUT4 n111_s1 (
+    .F(n111_6),
+    .I0(n111_7),
+    .I1(n113_10),
+    .I2(debounce_counter[9]),
+    .I3(button_lock_9) 
+);
+defparam n111_s1.INIT=16'h7800;
+  LUT3 n110_s1 (
+    .F(n110_6),
+    .I0(debounce_counter[10]),
+    .I1(n110_7),
+    .I2(button_lock_9) 
+);
+defparam n110_s1.INIT=8'h60;
+  LUT4 n108_s1 (
+    .F(n108_6),
+    .I0(debounce_counter[11]),
+    .I1(n109_7),
+    .I2(debounce_counter[12]),
+    .I3(button_lock_9) 
+);
+defparam n108_s1.INIT=16'h7800;
+  LUT4 n107_s1 (
+    .F(n107_6),
+    .I0(n109_7),
+    .I1(n107_7),
+    .I2(debounce_counter[13]),
+    .I3(button_lock_9) 
+);
+defparam n107_s1.INIT=16'h7800;
+  LUT4 n106_s1 (
+    .F(n106_6),
+    .I0(n106_7),
+    .I1(n110_7),
+    .I2(debounce_counter[14]),
+    .I3(button_lock_9) 
+);
+defparam n106_s1.INIT=16'h7800;
+  LUT2 n105_s1 (
+    .F(n105_6),
+    .I0(n105_7),
+    .I1(button_lock_9) 
+);
+defparam n105_s1.INIT=4'h8;
+  LUT3 n104_s1 (
+    .F(n104_6),
+    .I0(debounce_counter[16]),
+    .I1(n104_10),
+    .I2(button_lock_9) 
+);
+defparam n104_s1.INIT=8'h60;
+  LUT4 n103_s1 (
+    .F(n103_6),
+    .I0(debounce_counter[16]),
+    .I1(n104_10),
+    .I2(debounce_counter[17]),
+    .I3(button_lock_9) 
+);
+defparam n103_s1.INIT=16'h7800;
+  LUT3 n102_s1 (
+    .F(n102_6),
+    .I0(debounce_counter[18]),
+    .I1(n102_10),
+    .I2(button_lock_9) 
+);
+defparam n102_s1.INIT=8'h60;
+  LUT3 n101_s1 (
+    .F(n101_6),
+    .I0(debounce_counter[19]),
+    .I1(n101_7),
+    .I2(button_lock_9) 
+);
+defparam n101_s1.INIT=8'h60;
+  LUT4 n100_s1 (
+    .F(n100_6),
+    .I0(debounce_counter[19]),
+    .I1(n101_7),
+    .I2(debounce_counter[20]),
+    .I3(button_lock_9) 
+);
+defparam n100_s1.INIT=16'h7800;
+  LUT4 n384_s1 (
+    .F(n384_4),
+    .I0(n384_8),
+    .I1(n384_9),
+    .I2(count_value_reg[7]),
+    .I3(count_value_reg[13]) 
+);
+defparam n384_s1.INIT=16'h0007;
+  LUT3 n384_s2 (
+    .F(n384_5),
+    .I0(n384_10),
+    .I1(count_value_reg[8]),
+    .I2(count_value_reg[13]) 
+);
+defparam n384_s2.INIT=8'h07;
+  LUT4 n384_s3 (
+    .F(n384_6),
+    .I0(count_value_reg[14]),
+    .I1(count_value_reg[15]),
+    .I2(n384_11),
+    .I3(n384_12) 
+);
+defparam n384_s3.INIT=16'h8000;
+  LUT4 n384_s4 (
+    .F(n384_7),
+    .I0(count_value_reg[25]),
+    .I1(n384_13),
+    .I2(n384_14),
+    .I3(n384_11) 
+);
+defparam n384_s4.INIT=16'hBF00;
+  LUT4 button_lock_s4 (
+    .F(button_lock_9),
+    .I0(button_lock_10),
+    .I1(button_lock_11),
+    .I2(button_lock_12),
+    .I3(button_lock_13) 
+);
+defparam button_lock_s4.INIT=16'h4F00;
+  LUT2 count_pending_2_s4 (
+    .F(count_pending_2_9),
+    .I0(count_pending[1]),
+    .I1(count_pending[0]) 
+);
+defparam count_pending_2_s4.INIT=4'h1;
+  LUT2 judge_led_status_s182 (
+    .F(judge_led_status_213),
+    .I0(count_pending[1]),
+    .I1(count_pending[0]) 
+);
+defparam judge_led_status_s182.INIT=4'h4;
+  LUT2 judge_led_status_s183 (
+    .F(judge_led_status_214),
+    .I0(count_pending[2]),
+    .I1(count_pending[1]) 
+);
+defparam judge_led_status_s183.INIT=4'h4;
+  LUT2 n118_s2 (
+    .F(n118_7),
+    .I0(debounce_counter[1]),
+    .I1(debounce_counter[0]) 
+);
+defparam n118_s2.INIT=4'h8;
+  LUT4 n116_s2 (
+    .F(n116_7),
+    .I0(debounce_counter[1]),
+    .I1(debounce_counter[0]),
+    .I2(debounce_counter[2]),
+    .I3(debounce_counter[3]) 
+);
+defparam n116_s2.INIT=16'h8000;
+  LUT2 n114_s2 (
+    .F(n114_7),
+    .I0(debounce_counter[4]),
+    .I1(debounce_counter[5]) 
+);
+defparam n114_s2.INIT=4'h8;
+  LUT2 n111_s2 (
+    .F(n111_7),
+    .I0(debounce_counter[7]),
+    .I1(debounce_counter[8]) 
+);
+defparam n111_s2.INIT=4'h8;
+  LUT4 n110_s2 (
+    .F(n110_7),
+    .I0(debounce_counter[9]),
+    .I1(n116_7),
+    .I2(n111_7),
+    .I3(n113_8) 
+);
+defparam n110_s2.INIT=16'h8000;
+  LUT2 n109_s2 (
+    .F(n109_7),
+    .I0(debounce_counter[10]),
+    .I1(n110_7) 
+);
+defparam n109_s2.INIT=4'h8;
+  LUT2 n107_s2 (
+    .F(n107_7),
+    .I0(debounce_counter[11]),
+    .I1(debounce_counter[12]) 
+);
+defparam n107_s2.INIT=4'h8;
+  LUT4 n106_s2 (
+    .F(n106_7),
+    .I0(debounce_counter[10]),
+    .I1(debounce_counter[11]),
+    .I2(debounce_counter[12]),
+    .I3(debounce_counter[13]) 
+);
+defparam n106_s2.INIT=16'h8000;
+  LUT4 n105_s2 (
+    .F(n105_7),
+    .I0(debounce_counter[14]),
+    .I1(n106_7),
+    .I2(n110_7),
+    .I3(debounce_counter[15]) 
+);
+defparam n105_s2.INIT=16'h7F80;
+  LUT4 n101_s2 (
+    .F(n101_7),
+    .I0(debounce_counter[18]),
+    .I1(n110_7),
+    .I2(n104_8),
+    .I3(n102_8) 
+);
+defparam n101_s2.INIT=16'h8000;
+  LUT3 n384_s5 (
+    .F(n384_8),
+    .I0(count_value_reg[4]),
+    .I1(count_value_reg[5]),
+    .I2(count_value_reg[6]) 
+);
+defparam n384_s5.INIT=8'h80;
+  LUT4 n384_s6 (
+    .F(n384_9),
+    .I0(count_value_reg[1]),
+    .I1(count_value_reg[0]),
+    .I2(count_value_reg[2]),
+    .I3(count_value_reg[3]) 
+);
+defparam n384_s6.INIT=16'h8000;
+  LUT4 n384_s7 (
+    .F(n384_10),
+    .I0(count_value_reg[9]),
+    .I1(count_value_reg[10]),
+    .I2(count_value_reg[11]),
+    .I3(count_value_reg[12]) 
+);
+defparam n384_s7.INIT=16'h8000;
+  LUT2 n384_s8 (
+    .F(n384_11),
+    .I0(\judge_led_status_judge_led_status_RAMREG_0_G[0]_2 ),
+    .I1(count_value_reg[28]) 
+);
+defparam n384_s8.INIT=4'h4;
+  LUT4 n384_s9 (
+    .F(n384_12),
+    .I0(count_value_reg[16]),
+    .I1(count_value_reg[17]),
+    .I2(count_value_reg[18]),
+    .I3(count_value_reg[20]) 
+);
+defparam n384_s9.INIT=16'h8000;
+  LUT4 n384_s10 (
+    .F(n384_13),
+    .I0(count_value_reg[20]),
+    .I1(count_value_reg[19]),
+    .I2(count_value_reg[26]),
+    .I3(count_value_reg[27]) 
+);
+defparam n384_s10.INIT=16'h0007;
+  LUT4 n384_s11 (
+    .F(n384_14),
+    .I0(count_value_reg[21]),
+    .I1(count_value_reg[22]),
+    .I2(count_value_reg[23]),
+    .I3(count_value_reg[24]) 
+);
+defparam n384_s11.INIT=16'h0001;
+  LUT4 button_lock_s5 (
+    .F(button_lock_10),
+    .I0(debounce_counter[4]),
+    .I1(n116_7),
+    .I2(debounce_counter[5]),
+    .I3(button_lock_14) 
+);
+defparam button_lock_s5.INIT=16'hF800;
+  LUT4 button_lock_s6 (
+    .F(button_lock_11),
+    .I0(debounce_counter[9]),
+    .I1(debounce_counter[14]),
+    .I2(n111_7),
+    .I3(button_lock_15) 
+);
+defparam button_lock_s6.INIT=16'h0100;
+  LUT4 button_lock_s7 (
+    .F(button_lock_12),
+    .I0(n106_7),
+    .I1(debounce_counter[14]),
+    .I2(button_lock_15),
+    .I3(button_lock_16) 
+);
+defparam button_lock_s7.INIT=16'hEF00;
+  LUT3 button_lock_s8 (
+    .F(button_lock_13),
+    .I0(debounce_counter[20]),
+    .I1(button_lock),
+    .I2(button_sync_2) 
+);
+defparam button_lock_s8.INIT=8'h70;
+  LUT3 n113_s3 (
+    .F(n113_8),
+    .I0(debounce_counter[4]),
+    .I1(debounce_counter[5]),
+    .I2(debounce_counter[6]) 
+);
+defparam n113_s3.INIT=8'h80;
+  LUT3 n104_s3 (
+    .F(n104_8),
+    .I0(debounce_counter[14]),
+    .I1(debounce_counter[15]),
+    .I2(n106_7) 
+);
+defparam n104_s3.INIT=8'h80;
+  LUT2 n102_s3 (
+    .F(n102_8),
+    .I0(debounce_counter[16]),
+    .I1(debounce_counter[17]) 
+);
+defparam n102_s3.INIT=4'h8;
+  LUT2 button_lock_s9 (
+    .F(button_lock_14),
+    .I0(debounce_counter[6]),
+    .I1(debounce_counter[8]) 
+);
+defparam button_lock_s9.INIT=4'h8;
+  LUT4 button_lock_s10 (
+    .F(button_lock_15),
+    .I0(debounce_counter[15]),
+    .I1(debounce_counter[16]),
+    .I2(debounce_counter[17]),
+    .I3(debounce_counter[18]) 
+);
+defparam button_lock_s10.INIT=16'h0001;
+  LUT2 button_lock_s11 (
+    .F(button_lock_16),
+    .I0(button_lock),
+    .I1(debounce_counter[19]) 
+);
+defparam button_lock_s11.INIT=4'h8;
+  LUT4 n102_s4 (
+    .F(n102_10),
+    .I0(n110_7),
+    .I1(n104_8),
+    .I2(debounce_counter[16]),
+    .I3(debounce_counter[17]) 
+);
+defparam n102_s4.INIT=16'h8000;
+  LUT4 n113_s4 (
+    .F(n113_10),
+    .I0(n116_7),
+    .I1(debounce_counter[4]),
+    .I2(debounce_counter[5]),
+    .I3(debounce_counter[6]) 
+);
+defparam n113_s4.INIT=16'h8000;
+  LUT4 n118_s3 (
+    .F(n118_9),
+    .I0(debounce_counter[2]),
+    .I1(debounce_counter[1]),
+    .I2(debounce_counter[0]),
+    .I3(button_lock_9) 
+);
+defparam n118_s3.INIT=16'h6A00;
+  LUT4 n104_s4 (
+    .F(n104_10),
+    .I0(n110_7),
+    .I1(debounce_counter[14]),
+    .I2(debounce_counter[15]),
+    .I3(n106_7) 
+);
+defparam n104_s4.INIT=16'h8000;
+  LUT4 n109_s3 (
+    .F(n109_9),
+    .I0(debounce_counter[11]),
+    .I1(debounce_counter[10]),
+    .I2(n110_7),
+    .I3(button_lock_9) 
+);
+defparam n109_s3.INIT=16'h6A00;
+  LUT3 judge_led_status_s187 (
+    .F(judge_led_status_219),
+    .I0(button_pressed),
+    .I1(count_pending[1]),
+    .I2(count_pending[0]) 
+);
+defparam judge_led_status_s187.INIT=8'h02;
+  LUT4 judge_led_status_s188 (
+    .F(judge_led_status_221),
+    .I0(count_pending[2]),
+    .I1(n384_3),
+    .I2(count_pending[1]),
+    .I3(count_pending[0]) 
+);
+defparam judge_led_status_s188.INIT=16'h0008;
+  LUT4 judge_led_status_s189 (
+    .F(judge_led_status_223),
+    .I0(count_pending[2]),
+    .I1(button_pressed),
+    .I2(count_pending[1]),
+    .I3(count_pending[0]) 
+);
+defparam judge_led_status_s189.INIT=16'h0400;
+  LUT4 judge_led_status_s190 (
+    .F(judge_led_status_225),
+    .I0(count_pending[2]),
+    .I1(n384_3),
+    .I2(count_pending[1]),
+    .I3(count_pending[0]) 
+);
+defparam judge_led_status_s190.INIT=16'h0800;
+  LUT4 judge_led_status_s191 (
+    .F(judge_led_status_227),
+    .I0(count_pending[2]),
+    .I1(n384_3),
+    .I2(count_pending[1]),
+    .I3(count_pending[0]) 
+);
+defparam judge_led_status_s191.INIT=16'h0400;
+  LUT4 judge_led_status_s192 (
+    .F(judge_led_status_229),
+    .I0(button_pressed),
+    .I1(count_pending[0]),
+    .I2(count_pending[2]),
+    .I3(count_pending[1]) 
+);
+defparam judge_led_status_s192.INIT=16'h0800;
+  LUT4 judge_led_status_s193 (
+    .F(judge_led_status_231),
+    .I0(count_pending[0]),
+    .I1(n384_3),
+    .I2(count_pending[2]),
+    .I3(count_pending[1]) 
+);
+defparam judge_led_status_s193.INIT=16'h0800;
+  LUT4 judge_led_status_s194 (
+    .F(judge_led_status_233),
+    .I0(count_pending[0]),
+    .I1(n384_3),
+    .I2(count_pending[2]),
+    .I3(count_pending[1]) 
+);
+defparam judge_led_status_s194.INIT=16'h0400;
+  LUT2 n200_s3 (
+    .F(n200_11),
+    .I0(count_value_reg[0]),
+    .I1(\judge_led_status_judge_led_status_RAMREG_0_G[0]_2 ) 
+);
+defparam n200_s3.INIT=4'h9;
+  LUT3 n99_s4 (
+    .F(n99_10),
+    .I0(button_sync_2),
+    .I1(button_lock_9),
+    .I2(button_lock) 
+);
+defparam n99_s4.INIT=8'hD3;
+  LUT4 n120_s4 (
+    .F(n120_10),
+    .I0(button_lock),
+    .I1(button_sync_2),
+    .I2(button_lock_9),
+    .I3(debounce_counter[0]) 
+);
+defparam n120_s4.INIT=16'h44B0;
+  LUT2 debounce_counter_20_s4 (
+    .F(debounce_counter_20_10),
+    .I0(button_lock),
+    .I1(button_sync_2) 
+);
+defparam debounce_counter_20_s4.INIT=4'hB;
+  DFFR button_pressed_s0 (
+    .Q(button_pressed),
+    .D(n98_5),
+    .CLK(clock_d),
+    .RESET(button_lock) 
+);
+defparam button_pressed_s0.INIT=1'b0;
+  DFFRE count_value_reg_28_s0 (
+    .Q(count_value_reg[28]),
+    .D(n172_1),
+    .CLK(clock_d),
+    .CE(n234_7),
+    .RESET(n384_3) 
+);
+defparam count_value_reg_28_s0.INIT=1'b0;
+  DFFRE count_value_reg_27_s0 (
+    .Q(count_value_reg[27]),
+    .D(n173_1),
+    .CLK(clock_d),
+    .CE(n234_7),
+    .RESET(n384_3) 
+);
+defparam count_value_reg_27_s0.INIT=1'b0;
+  DFFRE count_value_reg_26_s0 (
+    .Q(count_value_reg[26]),
+    .D(n174_1),
+    .CLK(clock_d),
+    .CE(n234_7),
+    .RESET(n384_3) 
+);
+defparam count_value_reg_26_s0.INIT=1'b0;
+  DFFRE count_value_reg_25_s0 (
+    .Q(count_value_reg[25]),
+    .D(n175_1),
+    .CLK(clock_d),
+    .CE(n234_7),
+    .RESET(n384_3) 
+);
+defparam count_value_reg_25_s0.INIT=1'b0;
+  DFFRE count_value_reg_24_s0 (
+    .Q(count_value_reg[24]),
+    .D(n176_1),
+    .CLK(clock_d),
+    .CE(n234_7),
+    .RESET(n384_3) 
+);
+defparam count_value_reg_24_s0.INIT=1'b0;
+  DFFRE count_value_reg_23_s0 (
+    .Q(count_value_reg[23]),
+    .D(n177_1),
+    .CLK(clock_d),
+    .CE(n234_7),
+    .RESET(n384_3) 
+);
+defparam count_value_reg_23_s0.INIT=1'b0;
+  DFFRE count_value_reg_22_s0 (
+    .Q(count_value_reg[22]),
+    .D(n178_1),
+    .CLK(clock_d),
+    .CE(n234_7),
+    .RESET(n384_3) 
+);
+defparam count_value_reg_22_s0.INIT=1'b0;
+  DFFRE count_value_reg_21_s0 (
+    .Q(count_value_reg[21]),
+    .D(n179_1),
+    .CLK(clock_d),
+    .CE(n234_7),
+    .RESET(n384_3) 
+);
+defparam count_value_reg_21_s0.INIT=1'b0;
+  DFFRE count_value_reg_20_s0 (
+    .Q(count_value_reg[20]),
+    .D(n180_1),
+    .CLK(clock_d),
+    .CE(n234_7),
+    .RESET(n384_3) 
+);
+defparam count_value_reg_20_s0.INIT=1'b0;
+  DFFRE count_value_reg_19_s0 (
+    .Q(count_value_reg[19]),
+    .D(n181_1),
+    .CLK(clock_d),
+    .CE(n234_7),
+    .RESET(n384_3) 
+);
+defparam count_value_reg_19_s0.INIT=1'b0;
+  DFFRE count_value_reg_18_s0 (
+    .Q(count_value_reg[18]),
+    .D(n182_1),
+    .CLK(clock_d),
+    .CE(n234_7),
+    .RESET(n384_3) 
+);
+defparam count_value_reg_18_s0.INIT=1'b0;
+  DFFRE count_value_reg_17_s0 (
+    .Q(count_value_reg[17]),
+    .D(n183_1),
+    .CLK(clock_d),
+    .CE(n234_7),
+    .RESET(n384_3) 
+);
+defparam count_value_reg_17_s0.INIT=1'b0;
+  DFFRE count_value_reg_16_s0 (
+    .Q(count_value_reg[16]),
+    .D(n184_1),
+    .CLK(clock_d),
+    .CE(n234_7),
+    .RESET(n384_3) 
+);
+defparam count_value_reg_16_s0.INIT=1'b0;
+  DFFRE count_value_reg_15_s0 (
+    .Q(count_value_reg[15]),
+    .D(n185_1),
+    .CLK(clock_d),
+    .CE(n234_7),
+    .RESET(n384_3) 
+);
+defparam count_value_reg_15_s0.INIT=1'b0;
+  DFFRE count_value_reg_14_s0 (
+    .Q(count_value_reg[14]),
+    .D(n186_1),
+    .CLK(clock_d),
+    .CE(n234_7),
+    .RESET(n384_3) 
+);
+defparam count_value_reg_14_s0.INIT=1'b0;
+  DFFRE count_value_reg_13_s0 (
+    .Q(count_value_reg[13]),
+    .D(n187_1),
+    .CLK(clock_d),
+    .CE(n234_7),
+    .RESET(n384_3) 
+);
+defparam count_value_reg_13_s0.INIT=1'b0;
+  DFFRE count_value_reg_12_s0 (
+    .Q(count_value_reg[12]),
+    .D(n188_1),
+    .CLK(clock_d),
+    .CE(n234_7),
+    .RESET(n384_3) 
+);
+defparam count_value_reg_12_s0.INIT=1'b0;
+  DFFRE count_value_reg_11_s0 (
+    .Q(count_value_reg[11]),
+    .D(n189_1),
+    .CLK(clock_d),
+    .CE(n234_7),
+    .RESET(n384_3) 
+);
+defparam count_value_reg_11_s0.INIT=1'b0;
+  DFFRE count_value_reg_10_s0 (
+    .Q(count_value_reg[10]),
+    .D(n190_1),
+    .CLK(clock_d),
+    .CE(n234_7),
+    .RESET(n384_3) 
+);
+defparam count_value_reg_10_s0.INIT=1'b0;
+  DFFRE count_value_reg_9_s0 (
+    .Q(count_value_reg[9]),
+    .D(n191_1),
+    .CLK(clock_d),
+    .CE(n234_7),
+    .RESET(n384_3) 
+);
+defparam count_value_reg_9_s0.INIT=1'b0;
+  DFFRE count_value_reg_8_s0 (
+    .Q(count_value_reg[8]),
+    .D(n192_1),
+    .CLK(clock_d),
+    .CE(n234_7),
+    .RESET(n384_3) 
+);
+defparam count_value_reg_8_s0.INIT=1'b0;
+  DFFRE count_value_reg_7_s0 (
+    .Q(count_value_reg[7]),
+    .D(n193_1),
+    .CLK(clock_d),
+    .CE(n234_7),
+    .RESET(n384_3) 
+);
+defparam count_value_reg_7_s0.INIT=1'b0;
+  DFFRE count_value_reg_6_s0 (
+    .Q(count_value_reg[6]),
+    .D(n194_1),
+    .CLK(clock_d),
+    .CE(n234_7),
+    .RESET(n384_3) 
+);
+defparam count_value_reg_6_s0.INIT=1'b0;
+  DFFRE count_value_reg_5_s0 (
+    .Q(count_value_reg[5]),
+    .D(n195_1),
+    .CLK(clock_d),
+    .CE(n234_7),
+    .RESET(n384_3) 
+);
+defparam count_value_reg_5_s0.INIT=1'b0;
+  DFFRE count_value_reg_4_s0 (
+    .Q(count_value_reg[4]),
+    .D(n196_1),
+    .CLK(clock_d),
+    .CE(n234_7),
+    .RESET(n384_3) 
+);
+defparam count_value_reg_4_s0.INIT=1'b0;
+  DFFRE count_value_reg_3_s0 (
+    .Q(count_value_reg[3]),
+    .D(n197_1),
+    .CLK(clock_d),
+    .CE(n234_7),
+    .RESET(n384_3) 
+);
+defparam count_value_reg_3_s0.INIT=1'b0;
+  DFFRE count_value_reg_2_s0 (
+    .Q(count_value_reg[2]),
+    .D(n198_1),
+    .CLK(clock_d),
+    .CE(n234_7),
+    .RESET(n384_3) 
+);
+defparam count_value_reg_2_s0.INIT=1'b0;
+  DFFRE count_value_reg_1_s0 (
+    .Q(count_value_reg[1]),
+    .D(n199_1),
+    .CLK(clock_d),
+    .CE(n234_7),
+    .RESET(n384_3) 
+);
+defparam count_value_reg_1_s0.INIT=1'b0;
+  DFFS button_sync_1_s1 (
+    .Q(button_sync_1),
+    .D(button_d),
+    .CLK(clock_d),
+    .SET(GND) 
+);
+defparam button_sync_1_s1.INIT=1'b1;
+  DFFS button_sync_2_s1 (
+    .Q(button_sync_2),
+    .D(button_sync_1),
+    .CLK(clock_d),
+    .SET(GND) 
+);
+defparam button_sync_2_s1.INIT=1'b1;
+  DFFE debounce_counter_20_s1 (
+    .Q(debounce_counter[20]),
+    .D(n100_6),
+    .CLK(clock_d),
+    .CE(debounce_counter_20_10) 
+);
+defparam debounce_counter_20_s1.INIT=1'b0;
+  DFFE debounce_counter_19_s1 (
+    .Q(debounce_counter[19]),
+    .D(n101_6),
+    .CLK(clock_d),
+    .CE(debounce_counter_20_10) 
+);
+defparam debounce_counter_19_s1.INIT=1'b0;
+  DFFE debounce_counter_18_s1 (
+    .Q(debounce_counter[18]),
+    .D(n102_6),
+    .CLK(clock_d),
+    .CE(debounce_counter_20_10) 
+);
+defparam debounce_counter_18_s1.INIT=1'b0;
+  DFFE debounce_counter_17_s1 (
+    .Q(debounce_counter[17]),
+    .D(n103_6),
+    .CLK(clock_d),
+    .CE(debounce_counter_20_10) 
+);
+defparam debounce_counter_17_s1.INIT=1'b0;
+  DFFE debounce_counter_16_s1 (
+    .Q(debounce_counter[16]),
+    .D(n104_6),
+    .CLK(clock_d),
+    .CE(debounce_counter_20_10) 
+);
+defparam debounce_counter_16_s1.INIT=1'b0;
+  DFFE debounce_counter_15_s1 (
+    .Q(debounce_counter[15]),
+    .D(n105_6),
+    .CLK(clock_d),
+    .CE(debounce_counter_20_10) 
+);
+defparam debounce_counter_15_s1.INIT=1'b0;
+  DFFE debounce_counter_14_s1 (
+    .Q(debounce_counter[14]),
+    .D(n106_6),
+    .CLK(clock_d),
+    .CE(debounce_counter_20_10) 
+);
+defparam debounce_counter_14_s1.INIT=1'b0;
+  DFFE debounce_counter_13_s1 (
+    .Q(debounce_counter[13]),
+    .D(n107_6),
+    .CLK(clock_d),
+    .CE(debounce_counter_20_10) 
+);
+defparam debounce_counter_13_s1.INIT=1'b0;
+  DFFE debounce_counter_12_s1 (
+    .Q(debounce_counter[12]),
+    .D(n108_6),
+    .CLK(clock_d),
+    .CE(debounce_counter_20_10) 
+);
+defparam debounce_counter_12_s1.INIT=1'b0;
+  DFFE debounce_counter_11_s1 (
+    .Q(debounce_counter[11]),
+    .D(n109_9),
+    .CLK(clock_d),
+    .CE(debounce_counter_20_10) 
+);
+defparam debounce_counter_11_s1.INIT=1'b0;
+  DFFE debounce_counter_10_s1 (
+    .Q(debounce_counter[10]),
+    .D(n110_6),
+    .CLK(clock_d),
+    .CE(debounce_counter_20_10) 
+);
+defparam debounce_counter_10_s1.INIT=1'b0;
+  DFFE debounce_counter_9_s1 (
+    .Q(debounce_counter[9]),
+    .D(n111_6),
+    .CLK(clock_d),
+    .CE(debounce_counter_20_10) 
+);
+defparam debounce_counter_9_s1.INIT=1'b0;
+  DFFE debounce_counter_8_s1 (
+    .Q(debounce_counter[8]),
+    .D(n112_6),
+    .CLK(clock_d),
+    .CE(debounce_counter_20_10) 
+);
+defparam debounce_counter_8_s1.INIT=1'b0;
+  DFFE debounce_counter_7_s1 (
+    .Q(debounce_counter[7]),
+    .D(n113_6),
+    .CLK(clock_d),
+    .CE(debounce_counter_20_10) 
+);
+defparam debounce_counter_7_s1.INIT=1'b0;
+  DFFE debounce_counter_6_s1 (
+    .Q(debounce_counter[6]),
+    .D(n114_6),
+    .CLK(clock_d),
+    .CE(debounce_counter_20_10) 
+);
+defparam debounce_counter_6_s1.INIT=1'b0;
+  DFFE debounce_counter_5_s1 (
+    .Q(debounce_counter[5]),
+    .D(n115_6),
+    .CLK(clock_d),
+    .CE(debounce_counter_20_10) 
+);
+defparam debounce_counter_5_s1.INIT=1'b0;
+  DFFE debounce_counter_4_s1 (
+    .Q(debounce_counter[4]),
+    .D(n116_6),
+    .CLK(clock_d),
+    .CE(debounce_counter_20_10) 
+);
+defparam debounce_counter_4_s1.INIT=1'b0;
+  DFFE debounce_counter_3_s1 (
+    .Q(debounce_counter[3]),
+    .D(n117_6),
+    .CLK(clock_d),
+    .CE(debounce_counter_20_10) 
+);
+defparam debounce_counter_3_s1.INIT=1'b0;
+  DFFE debounce_counter_2_s1 (
+    .Q(debounce_counter[2]),
+    .D(n118_9),
+    .CLK(clock_d),
+    .CE(debounce_counter_20_10) 
+);
+defparam debounce_counter_2_s1.INIT=1'b0;
+  DFFE debounce_counter_1_s1 (
+    .Q(debounce_counter[1]),
+    .D(n119_6),
+    .CLK(clock_d),
+    .CE(debounce_counter_20_10) 
+);
+defparam debounce_counter_1_s1.INIT=1'b0;
+  DFFE count_pending_2_s1 (
+    .Q(count_pending[2]),
+    .D(n156_4),
+    .CLK(clock_d),
+    .CE(count_pending_2_8) 
+);
+defparam count_pending_2_s1.INIT=1'b0;
+  DFFE count_pending_1_s1 (
+    .Q(count_pending[1]),
+    .D(n157_3),
+    .CLK(clock_d),
+    .CE(count_pending_2_8) 
+);
+defparam count_pending_1_s1.INIT=1'b0;
+  DFFE count_pending_0_s1 (
+    .Q(count_pending[0]),
+    .D(n158_5),
+    .CLK(clock_d),
+    .CE(count_pending_2_8) 
+);
+defparam count_pending_0_s1.INIT=1'b0;
+  DFFSE \judge_led_status_judge_led_status_RAMREG_0_G[0]_s0  (
+    .Q(\judge_led_status_judge_led_status_RAMREG_0_G[0]_2 ),
+    .D(judge_led_status_227),
+    .CLK(clock_d),
+    .CE(judge_led_status_204),
+    .SET(GND) 
+);
+defparam \judge_led_status_judge_led_status_RAMREG_0_G[0]_s0 .INIT=1'b1;
+  DFFSE \judge_led_status_judge_led_status_RAMREG_1_G[0]_s0  (
+    .Q(\judge_led_status_judge_led_status_RAMREG_1_G[0]_2 ),
+    .D(judge_led_status_233),
+    .CLK(clock_d),
+    .CE(judge_led_status_206),
+    .SET(GND) 
+);
+defparam \judge_led_status_judge_led_status_RAMREG_1_G[0]_s0 .INIT=1'b1;
+  DFFSE \judge_led_status_judge_led_status_RAMREG_2_G[0]_s0  (
+    .Q(\judge_led_status_judge_led_status_RAMREG_2_G[0]_2 ),
+    .D(judge_led_status_231),
+    .CLK(clock_d),
+    .CE(judge_led_status_208),
+    .SET(GND) 
+);
+defparam \judge_led_status_judge_led_status_RAMREG_2_G[0]_s0 .INIT=1'b1;
+  DFFSE \judge_led_status_judge_led_status_RAMREG_3_G[0]_s0  (
+    .Q(\judge_led_status_judge_led_status_RAMREG_3_G[0]_2 ),
+    .D(judge_led_status_221),
+    .CLK(clock_d),
+    .CE(judge_led_status_210),
+    .SET(GND) 
+);
+defparam \judge_led_status_judge_led_status_RAMREG_3_G[0]_s0 .INIT=1'b1;
+  DFFSE \judge_led_status_judge_led_status_RAMREG_4_G[0]_s0  (
+    .Q(\judge_led_status_judge_led_status_RAMREG_4_G[0]_2 ),
+    .D(judge_led_status_225),
+    .CLK(clock_d),
+    .CE(judge_led_status_212),
+    .SET(GND) 
+);
+defparam \judge_led_status_judge_led_status_RAMREG_4_G[0]_s0 .INIT=1'b1;
+  DFFR count_value_reg_0_s1 (
+    .Q(count_value_reg[0]),
+    .D(n200_11),
+    .CLK(clock_d),
+    .RESET(n384_3) 
+);
+defparam count_value_reg_0_s1.INIT=1'b0;
+  DFF button_lock_s12 (
+    .Q(button_lock),
+    .D(n99_10),
+    .CLK(clock_d) 
+);
+defparam button_lock_s12.INIT=1'b0;
+  DFF debounce_counter_0_s3 (
+    .Q(debounce_counter[0]),
+    .D(n120_10),
+    .CLK(clock_d) 
+);
+defparam debounce_counter_0_s3.INIT=1'b0;
+  ALU n199_s (
+    .SUM(n199_1),
+    .COUT(n199_2),
+    .I0(count_value_reg[1]),
+    .I1(count_value_reg[0]),
+    .I3(GND),
+    .CIN(GND) 
+);
+defparam n199_s.ALU_MODE=0;
+  ALU n198_s (
+    .SUM(n198_1),
+    .COUT(n198_2),
+    .I0(count_value_reg[2]),
+    .I1(GND),
+    .I3(GND),
+    .CIN(n199_2) 
+);
+defparam n198_s.ALU_MODE=0;
+  ALU n197_s (
+    .SUM(n197_1),
+    .COUT(n197_2),
+    .I0(count_value_reg[3]),
+    .I1(GND),
+    .I3(GND),
+    .CIN(n198_2) 
+);
+defparam n197_s.ALU_MODE=0;
+  ALU n196_s (
+    .SUM(n196_1),
+    .COUT(n196_2),
+    .I0(count_value_reg[4]),
+    .I1(GND),
+    .I3(GND),
+    .CIN(n197_2) 
+);
+defparam n196_s.ALU_MODE=0;
+  ALU n195_s (
+    .SUM(n195_1),
+    .COUT(n195_2),
+    .I0(count_value_reg[5]),
+    .I1(GND),
+    .I3(GND),
+    .CIN(n196_2) 
+);
+defparam n195_s.ALU_MODE=0;
+  ALU n194_s (
+    .SUM(n194_1),
+    .COUT(n194_2),
+    .I0(count_value_reg[6]),
+    .I1(GND),
+    .I3(GND),
+    .CIN(n195_2) 
+);
+defparam n194_s.ALU_MODE=0;
+  ALU n193_s (
+    .SUM(n193_1),
+    .COUT(n193_2),
+    .I0(count_value_reg[7]),
+    .I1(GND),
+    .I3(GND),
+    .CIN(n194_2) 
+);
+defparam n193_s.ALU_MODE=0;
+  ALU n192_s (
+    .SUM(n192_1),
+    .COUT(n192_2),
+    .I0(count_value_reg[8]),
+    .I1(GND),
+    .I3(GND),
+    .CIN(n193_2) 
+);
+defparam n192_s.ALU_MODE=0;
+  ALU n191_s (
+    .SUM(n191_1),
+    .COUT(n191_2),
+    .I0(count_value_reg[9]),
+    .I1(GND),
+    .I3(GND),
+    .CIN(n192_2) 
+);
+defparam n191_s.ALU_MODE=0;
+  ALU n190_s (
+    .SUM(n190_1),
+    .COUT(n190_2),
+    .I0(count_value_reg[10]),
+    .I1(GND),
+    .I3(GND),
+    .CIN(n191_2) 
+);
+defparam n190_s.ALU_MODE=0;
+  ALU n189_s (
+    .SUM(n189_1),
+    .COUT(n189_2),
+    .I0(count_value_reg[11]),
+    .I1(GND),
+    .I3(GND),
+    .CIN(n190_2) 
+);
+defparam n189_s.ALU_MODE=0;
+  ALU n188_s (
+    .SUM(n188_1),
+    .COUT(n188_2),
+    .I0(count_value_reg[12]),
+    .I1(GND),
+    .I3(GND),
+    .CIN(n189_2) 
+);
+defparam n188_s.ALU_MODE=0;
+  ALU n187_s (
+    .SUM(n187_1),
+    .COUT(n187_2),
+    .I0(count_value_reg[13]),
+    .I1(GND),
+    .I3(GND),
+    .CIN(n188_2) 
+);
+defparam n187_s.ALU_MODE=0;
+  ALU n186_s (
+    .SUM(n186_1),
+    .COUT(n186_2),
+    .I0(count_value_reg[14]),
+    .I1(GND),
+    .I3(GND),
+    .CIN(n187_2) 
+);
+defparam n186_s.ALU_MODE=0;
+  ALU n185_s (
+    .SUM(n185_1),
+    .COUT(n185_2),
+    .I0(count_value_reg[15]),
+    .I1(GND),
+    .I3(GND),
+    .CIN(n186_2) 
+);
+defparam n185_s.ALU_MODE=0;
+  ALU n184_s (
+    .SUM(n184_1),
+    .COUT(n184_2),
+    .I0(count_value_reg[16]),
+    .I1(GND),
+    .I3(GND),
+    .CIN(n185_2) 
+);
+defparam n184_s.ALU_MODE=0;
+  ALU n183_s (
+    .SUM(n183_1),
+    .COUT(n183_2),
+    .I0(count_value_reg[17]),
+    .I1(GND),
+    .I3(GND),
+    .CIN(n184_2) 
+);
+defparam n183_s.ALU_MODE=0;
+  ALU n182_s (
+    .SUM(n182_1),
+    .COUT(n182_2),
+    .I0(count_value_reg[18]),
+    .I1(GND),
+    .I3(GND),
+    .CIN(n183_2) 
+);
+defparam n182_s.ALU_MODE=0;
+  ALU n181_s (
+    .SUM(n181_1),
+    .COUT(n181_2),
+    .I0(count_value_reg[19]),
+    .I1(GND),
+    .I3(GND),
+    .CIN(n182_2) 
+);
+defparam n181_s.ALU_MODE=0;
+  ALU n180_s (
+    .SUM(n180_1),
+    .COUT(n180_2),
+    .I0(count_value_reg[20]),
+    .I1(GND),
+    .I3(GND),
+    .CIN(n181_2) 
+);
+defparam n180_s.ALU_MODE=0;
+  ALU n179_s (
+    .SUM(n179_1),
+    .COUT(n179_2),
+    .I0(count_value_reg[21]),
+    .I1(GND),
+    .I3(GND),
+    .CIN(n180_2) 
+);
+defparam n179_s.ALU_MODE=0;
+  ALU n178_s (
+    .SUM(n178_1),
+    .COUT(n178_2),
+    .I0(count_value_reg[22]),
+    .I1(GND),
+    .I3(GND),
+    .CIN(n179_2) 
+);
+defparam n178_s.ALU_MODE=0;
+  ALU n177_s (
+    .SUM(n177_1),
+    .COUT(n177_2),
+    .I0(count_value_reg[23]),
+    .I1(GND),
+    .I3(GND),
+    .CIN(n178_2) 
+);
+defparam n177_s.ALU_MODE=0;
+  ALU n176_s (
+    .SUM(n176_1),
+    .COUT(n176_2),
+    .I0(count_value_reg[24]),
+    .I1(GND),
+    .I3(GND),
+    .CIN(n177_2) 
+);
+defparam n176_s.ALU_MODE=0;
+  ALU n175_s (
+    .SUM(n175_1),
+    .COUT(n175_2),
+    .I0(count_value_reg[25]),
+    .I1(GND),
+    .I3(GND),
+    .CIN(n176_2) 
+);
+defparam n175_s.ALU_MODE=0;
+  ALU n174_s (
+    .SUM(n174_1),
+    .COUT(n174_2),
+    .I0(count_value_reg[26]),
+    .I1(GND),
+    .I3(GND),
+    .CIN(n175_2) 
+);
+defparam n174_s.ALU_MODE=0;
+  ALU n173_s (
+    .SUM(n173_1),
+    .COUT(n173_2),
+    .I0(count_value_reg[27]),
+    .I1(GND),
+    .I3(GND),
+    .CIN(n174_2) 
+);
+defparam n173_s.ALU_MODE=0;
+  ALU n172_s (
+    .SUM(n172_1),
+    .COUT(n172_0_COUT),
+    .I0(count_value_reg[28]),
+    .I1(GND),
+    .I3(GND),
+    .CIN(n173_2) 
+);
+defparam n172_s.ALU_MODE=0;
+  INV n98_s2 (
+    .O(n98_5),
+    .I(button_sync_2) 
+);
+  INV n158_s2 (
+    .O(n158_5),
+    .I(count_pending[0]) 
+);
+  INV n234_s3 (
+    .O(n234_7),
+    .I(\judge_led_status_judge_led_status_RAMREG_0_G[0]_2 ) 
 );
   VCC VCC_cZ (
     .V(VCC)

@@ -1,2 +1,2 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<Module name="roulette"/>
+<Module name="roulette" Register="62" Alu="28" Lut="82" T_Register="62(62)" T_Alu="28(28)" T_Lut="82(82)"/>

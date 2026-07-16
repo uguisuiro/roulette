@@ -1,16 +1,18 @@
-Reading netlist file: "C:\Users\maine\Documents\roulette\roulette_server\impl\gwsynthesis\roulette_server.vg"
-Parsing netlist file "C:\Users\maine\Documents\roulette\roulette_server\impl\gwsynthesis\roulette_server.vg" completed
+Reading netlist file: "\\mac\Home\Documents\roulette\roulette_server\impl\gwsynthesis\roulette_server.vg"
+Parsing netlist file "\\mac\Home\Documents\roulette\roulette_server\impl\gwsynthesis\roulette_server.vg" completed
 Processing netlist completed
-Reading constraint file: "C:\Users\maine\Documents\roulette\roulette_server\src\roulette_server.cst"
+Reading constraint file: "\\mac\Home\Documents\roulette\roulette_server\src\roulette_server.cst"
 Physical Constraint parsed completed
 Running placement......
 [10%] Placement Phase 0 completed
 [20%] Placement Phase 1 completed
 [30%] Placement Phase 2 completed
+WARN  (TA1132) :  'clock' was determined to be a clock but was not created.
 [50%] Placement Phase 3 completed
 Running routing......
 [60%] Routing Phase 0 completed
 [70%] Routing Phase 1 completed
+[80%] Routing Phase 2 completed
 [90%] Routing Phase 3 completed
 Running timing analysis......
 [95%] Timing analysis completed
@@ -19,10 +21,10 @@ Bitstream generation in progress......
 Bitstream generation completed
 Running power analysis......
 [100%] Power analysis completed
-Generate file "C:\Users\maine\Documents\roulette\roulette_server\impl\pnr\roulette_server.power.html" completed
-Generate file "C:\Users\maine\Documents\roulette\roulette_server\impl\pnr\roulette_server.pin.html" completed
-Generate file "C:\Users\maine\Documents\roulette\roulette_server\impl\pnr\roulette_server.rpt.html" completed
-Generate file "C:\Users\maine\Documents\roulette\roulette_server\impl\pnr\roulette_server.rpt.txt" completed
-Generate file "C:\Users\maine\Documents\roulette\roulette_server\impl\pnr\roulette_server.tr.html" completed
-Mon Jun 22 14:21:28 2026
+Generate file "\\mac\Home\Documents\roulette\roulette_server\impl\pnr\roulette_server.power.html" completed
+Generate file "\\mac\Home\Documents\roulette\roulette_server\impl\pnr\roulette_server.pin.html" completed
+Generate file "\\mac\Home\Documents\roulette\roulette_server\impl\pnr\roulette_server.rpt.html" completed
+Generate file "\\mac\Home\Documents\roulette\roulette_server\impl\pnr\roulette_server.rpt.txt" completed
+Generate file "\\mac\Home\Documents\roulette\roulette_server\impl\pnr\roulette_server.tr.html" completed
+Thu Jul 16 22:36:29 2026
 

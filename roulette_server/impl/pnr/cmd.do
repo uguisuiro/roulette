@@ -1,8 +1,8 @@
--d C:\Users\maine\Documents\roulette\roulette_server\impl\gwsynthesis\roulette_server.vg
+-d \\mac\Home\Documents\roulette\roulette_server\impl\gwsynthesis\roulette_server.vg
 -p GW2A-18-PBGA256-8
 -pn GW2A-LV18PG256C8/I7
--cst C:\Users\maine\Documents\roulette\roulette_server\src\roulette_server.cst
--cfg C:\Users\maine\Documents\roulette\roulette_server\impl\pnr\device.cfg
+-cst \\mac\Home\Documents\roulette\roulette_server\src\roulette_server.cst
+-cfg \\mac\Home\Documents\roulette\roulette_server\impl\pnr\device.cfg
 -bit
 -tr
 -ph
